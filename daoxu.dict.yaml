@@ -1,0 +1,31 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 倒序输入法词典
+#
+
+---
+name: daoxu
+version: "0.1"
+sort: by_weight
+use_preset_vocabulary: true
+...
+
+# 字
+你	ni
+好	hao
+我	wo
+们	men
+中	zhong
+文	wen
+倒	dao
+序	xu
+输	shu
+入	ru
+的	de
+
+# 词
+你好	ni hao
+我们	wo men
+中文	zhong wen
+倒序输入	dao xu shu ru
